@@ -5,8 +5,31 @@
 
 
 task1
-..
+## HadoopMapReduce Algorithm
+### Implement MapReduce algorithmforfindingFacebook common friends problem and run the MapReduce job on Apache Hadoop
 
+### Input Set
+* Data are separate by a dash, left side of dash represents the person, right side of the dash represent friends of the current person
+* Also, friends are split by comma
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task1/FRIENDS/INPUT.PNG?raw=true)
+
+### Main function of the program
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task1/FRIENDS/MAIN.PNG?raw=true)
+
+### map stage of the program
+* Using regular expression to parse all input data, and store them into a list;
+* Write down all key-value pairs as friend-friend form.
+* Record all relationships.
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task1/FRIENDS/MAP.PNG?raw=true)
+
+### Reduce stage of the program.
+* Using a hashmap to store all data
+* use a tmp array to determine if two person have mutual friends, if so record this relationship and add to the output list
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task1/FRIENDS/REDUCE.PNG?raw=true)
+
+### Output of the program
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task1/FRIENDS/OUTPUT.PNG?raw=true)
 task2
 
 
