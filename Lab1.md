@@ -45,7 +45,7 @@ task1
 
 ***
 
-## Task 2: 
+## Task 2: By Muhammad Mohzary
 
 The main goal of task 2 is to implement MapReduce algorithm to perform analysis on YouTube dataset which has 10 attributes such as video id, up loader of the video, category of the video, and rating. This use case is divided into two parts, part 1 aims to find out the top 5 categories with maximum number of videos, and part 2 aims two find the top 10 rated videos in the dataset.
 
@@ -60,6 +60,11 @@ YouTube Dataset can be found in this link: https://github.com/scvnq/Bigdata/blob
 ![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/dataset-file.png)
 
 **Problem 1:** to find out the top 5 categories with maximum number of videos
+
+So, to solve this part, first we used YouTube dataset as an input file, then we split every line in the dataset to prepare the input data for the map function. After that, we run Map function in order to get key value pair for each record in in the dataset file, in this case category will be the key. out put of the mapper will look like (comedy, 1). Then, Shuffling function will run to sort the mapper output. As a result, we are going to have a map for each category like ((comedy, 1),(comedy, 1),(comedy, 1)) similar to the figure below. Then, we will run the reduce function to get the final total of videos in each category.
+
+First, we implement the MapReduce code using IntelliJ IDE. Next, We generate the Jar file to use it later in cloudera and Hadoop. 
+
 
 
 
