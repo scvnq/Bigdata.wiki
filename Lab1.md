@@ -121,6 +121,9 @@ Since we have the jar file for our source code now we can run it in hadoop. So, 
 
 5.Education 65
 
+
+Source Code for the first part can be found here:
+https://github.com/scvnq/Bigdata/blob/master/lab1/task2/source/src/main/java/com/lendap/hadoop/TopCategories.java
  
 ***
 
