@@ -39,8 +39,16 @@ task1
 
 ### Output of the program
 ![](https://github.com/scvnq/Bigdata/blob/master/lab1/task1/FRIENDS/OUTPUT.PNG?raw=true)
-task2
 
+----------------------------------------------------------------------------
+
+***
+
+## Task 2: 
+
+The main goal of task 2 is to implement MapReduce algorithm to perform analysis on YouTube dataset which has 10 attributes such as video id, up loader of the video, category of the video, and rating. This use case is divided into two parts, part 1 aims to find out the top 5 categories with maximum number of videos, and part 2 aims two find the top 10 rated videos in the dataset.
+
+***
 
 ----------------------------------------------------------------------------
 
