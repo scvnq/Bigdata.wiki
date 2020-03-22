@@ -2,14 +2,15 @@
 **Lab 1: Team 5**
 
 Repository Link: https://github.com/scvnq/Bigdata/tree/master/lab1
+
 Video Link: 
 
 
-| Student Name | Class ID | Lab ID | Email |
-| :------: | :------: | :------: | :------: |
-| Chen Sun | 16 |  5 | @mail.umkc.edu |
-| Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
-| Student3 | id |  5 | @mail.umkc.edu  |
+| Student Name | Class ID | Lab ID | Email | Task |
+| :------: | :------: | :------: | :------: | :------: |
+| Chen Sun | 16 |  5 | @mail.umkc.edu | Task 1 |
+| Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu | Task 2 |
+| Student3 | id |  5 | @mail.umkc.edu  | Task 3 |
 
 
 
