@@ -124,7 +124,66 @@ Since we have the jar file for our source code now we can run it in hadoop. So, 
 
 Source Code for the first part can be found here:
 https://github.com/scvnq/Bigdata/blob/master/lab1/task2/source/src/main/java/com/lendap/hadoop/TopCategories.java
- 
+
+
+
+
+**Problem 2:** to find out the top 10 rated videos in the YouTube dataset.
+
+To solve this part, first we used YouTube dataset as an input file, then we split every line in the dataset to prepare the input data for the map function. After that, we run Map function in order to get key value pairs for each record in in the dataset file, in this case video id will be the key and the average of the rate will be the value. The output of the mapper will look like (vnrexuoiw, 4.90). Then, Shuffling function will run to sort the mapper output. Then, we will run the reduce function to get the final rate average for each category.
+
+First, we implement the MapReduce code using IntelliJ IDE. Next, We generate the Jar file to use it later in cloudera and Hadoop. 
+
+- As shown in screenshot below, Code is running in the IntelliJ IDE, we created TopRatedVideos class, Mapper, and Reducer classes.
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation2/Code-in-Intellij.png)
+
+-The Mapper Code in the IntelliJ IDE. you can see, we first split the data by line using regex. Then, we used the mapper to map the data as key value pairs. Also, we get the video id and rate. We convert rate from string to float to compute the average later in the reducer.
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation2/Mapper.png)
+
+-The Reducer code in the IntelliJ IDE.
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation2/Reducer.png)
+
+-The main code of the topRatedVideos class:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation2/main-code.png)
+
+-The build result after we run the code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/build-output.png)
+
+-The output of our MapReduce code, as you can see below, it returns key value pairs of vidoe Id and the rate average for each video. 
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation2/Output.png) 
+
+-We generated the Jar file from the source code: 
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/4.png)
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/5.png)
+
+Since we have the jar file for our source code now we can run it in hadoop. So, first we store the dataset in the HDFS. After that, we used the jar file to compute the number of videos in each category.
+
+-To store the dataset in the HDFS:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/put-dataset-in-HDFS.png)
+
+-To show the top 10 rated videos:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/top-10-rated-videos.png)
+
+-The final result in Hue:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/top-10-rated-videos-in-hue.png)
+
+Source code for this problem can be found here:
+
+https://github.com/scvnq/Bigdata/blob/master/lab1/task2/source/src/main/java/com/lendap/hadoop/TopRatedVideos.java
+
+
+
 ***
 
 ----------------------------------------------------------------------------
