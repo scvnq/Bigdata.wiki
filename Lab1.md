@@ -63,6 +63,8 @@ YouTube Dataset can be found in this link: https://github.com/scvnq/Bigdata/blob
 
 So, to solve this part, first we used YouTube dataset as an input file, then we split every line in the dataset to prepare the input data for the map function. After that, we run Map function in order to get key value pair for each record in in the dataset file, in this case category will be the key. out put of the mapper will look like (comedy, 1). Then, Shuffling function will run to sort the mapper output. As a result, we are going to have a map for each category like ((comedy, 1),(comedy, 1),(comedy, 1)) similar to the figure below. Then, we will run the reduce function to get the final total of videos in each category.
 
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/Digram1.png)
+
 First, we implement the MapReduce code using IntelliJ IDE. Next, We generate the Jar file to use it later in cloudera and Hadoop. 
 
 - As shown in screenshot below, Code is running in the IntelliJ IDE, we created TopCategories class, Mapper, and Reducer classes.
