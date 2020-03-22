@@ -59,6 +59,10 @@ YouTube Dataset can be found in this link: https://github.com/scvnq/Bigdata/blob
 
 ![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/dataset-file.png)
 
+**Problem 1:** to find out the top 5 categories with maximum number of videos
+
+
+
 ***
 
 ----------------------------------------------------------------------------
