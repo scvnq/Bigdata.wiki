@@ -8,9 +8,7 @@ Video Link:
 | Student Name | Class ID | Lab ID | Email |
 | :------: | :------: | :------: | :------: |
 | Chen Sun | 16 |  5 | @mail.umkc.edu |
-
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
-
 | Student3 | id |  5 | @mail.umkc.edu  |
 
 
