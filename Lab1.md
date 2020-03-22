@@ -89,6 +89,26 @@ First, we implement the MapReduce code using IntelliJ IDE. Next, We generate the
 
 ![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/Output_File.png) 
 
+-We generated the Jar file from the source code: 
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/1.png)
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/2.png)
+
+Since we have the jar file for our source code now we can run it in hadoop. So, first we store the dataset in the HDFS. After that, we used the jar file to compute the number of videos in each category.
+
+-To store the dataset in the HDFS:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/put-dataset-in-HDFS.png)
+
+-To show the top 5 categories with maximum number of videos:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/top-5-categories.png)
+
+- The final result in Hue:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/output1-in-hue.png)
+ 
 ***
 
 ----------------------------------------------------------------------------
