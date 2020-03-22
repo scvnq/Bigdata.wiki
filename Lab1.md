@@ -65,8 +65,29 @@ So, to solve this part, first we used YouTube dataset as an input file, then we 
 
 First, we implement the MapReduce code using IntelliJ IDE. Next, We generate the Jar file to use it later in cloudera and Hadoop. 
 
+- As shown in screenshot below, Code is running in the IntelliJ IDE, we created TopCategories class, Mapper, and Reducer classes.
 
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/Intellij-Environment.png)
 
+-The Mapper Code in the IntelliJ IDE. you can see, we first split the data by line using regex. Then, we used the mapper to map the data as key value pairs.
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/Mapper.png)
+
+-The Reducer code in the IntelliJ IDE.
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/Reducer.png)
+
+-The main code of the TopCategories class:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/Main-Code.png)
+
+-The build result after we run the code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/build-output.png)
+
+-The output of our MapReduce code, as you can see below, it returns key value pairs of categories and number of videos in each category. Entertainment category is the most popular category with 911 videos.
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/Output_File.png) 
 
 ***
 
