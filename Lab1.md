@@ -105,9 +105,22 @@ Since we have the jar file for our source code now we can run it in hadoop. So, 
 
 ![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/top-5-categories.png)
 
-- The final result in Hue:
+-The final result in Hue:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation3/output1-in-hue.png)
+
+**Final result:** The top 5 categories with maximum number of videos are:
+
+1.Entertainment 911
+
+2.Music 870
+
+3.Comedy 420
+
+4.Sports 253
+
+5.Education 65
+
  
 ***
 
