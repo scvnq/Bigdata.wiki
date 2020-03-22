@@ -53,7 +53,11 @@ The main goal of task 2 is to implement MapReduce algorithm to perform analysis 
 
 In this task we used YouTube dataset which consists of 10 columns, column 1 is of type text represents the video id, column 2, is in text type to store video uploader username, column 3 is numeric column to save time interval of the video, column 4 is text column to represent the video category. We are going to use the category column in the first part to find out the top 5 categories with maximum number of videos. Column 5 is numeric to store the length of the video. Column 6 is numeric as well and it is used to store number views for the video. Column 7 is a numeric attribute used to save rating given for the video. We are going to use this column in the second part to find out top 10 rated videos in the dataset. Column 8 is numeric as well and it is used to save number of ratings given to the video. Column 9 is in numeric format to save the number of comments. Finally, column 10 is text attribute to store related video id to the uploaded video.
 
-YouTube Dataset can be found in this link: https://github.com/scvnq/Bigdata/blob/master/lab1/task2/datasets/youtubedata.txt    
+YouTube Dataset can be found in this link: https://github.com/scvnq/Bigdata/blob/master/lab1/task2/datasets/youtubedata.txt 
+
+-YouTube dataset in the IntelliJ IDE:   
+
+![](https://github.com/scvnq/Bigdata/blob/master/lab1/task2/documentation/dataset-file.png)
 
 ***
 
