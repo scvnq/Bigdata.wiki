@@ -10,7 +10,7 @@ Video Link: https://youtu.be/JxQwVJJFJJw
 | :------: | :------: | :------: | :------: | :------: |
 | Chen Sun | 16 |  5 | scvnq@mail.umkc.edu | Task 3 |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu | Task 2 |
-| Student3 | id |  5 | @mail.umkc.edu  | Task 3 |
+| Tiancheng Xie | 18 |  5 | xtc569@mail.umkc.edu  | Task 1|
 | Jiaqing Lyu | 10 |  5 | ljn29@mail.umkc.edu  | Task 3 |
 
 
