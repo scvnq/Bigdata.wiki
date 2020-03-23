@@ -238,7 +238,7 @@ List 10 hero's name, hair,race and Agility.
 
 **Query4**
 
-List 10 heroes' names, race and hair. Heroes' names start with M
+List 10 heroes' names, race and hair. Heroes' names start with B
 
 -select name, race, hair from hero1 where name like 'B%' limit 10;
 
