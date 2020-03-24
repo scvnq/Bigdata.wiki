@@ -3,7 +3,13 @@
 
 Repository Link: https://github.com/scvnq/Bigdata/tree/master/lab1
 
-Video Link: https://youtu.be/JxQwVJJFJJw
+Video Link: 
+
+task1:https://youtu.be/rnIlBDhFUg0
+
+task2：https://youtu.be/P1vjaouyDDI
+
+task3:https://youtu.be/JxQwVJJFJJw
 
 
 | Student Name | Class ID | Lab ID | Email | Task |
