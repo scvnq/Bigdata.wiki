@@ -2,13 +2,13 @@
 
 ### Team5:
 
-**Chen Sun 16**
+**Chen Sun: 16**
 
-**Jiaqing Lyu 10**
+**Jiaqing Lyu: 10**
 
-**Tiancheng Xie 18**
+**Tiancheng Xie: 18**
 
-**Muhammad Ali H Mohzary 13**
+**Muhammad Ali H Mohzary: 13**
 
 
 ## Project proposal
