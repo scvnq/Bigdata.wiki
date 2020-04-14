@@ -40,6 +40,8 @@ Because we use a large dataset as training set, it can be accurate to identify a
 
 The features of our project will include the classification of tweets. When the user input some words or a sentence, the system can identify whether it is an abuse or a non-abuse based on the keyword.
 
+Ignore abuse tweets by filter.
+
 References:
 https://sites.google.com/view/icwsm2020datachallenge/home
 
