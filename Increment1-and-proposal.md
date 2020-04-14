@@ -42,7 +42,8 @@ The features of our project will include the classification of tweets. When the 
 
 Ignore abuse tweets by filter.
 
-References:
+### References:
+
 https://sites.google.com/view/icwsm2020datachallenge/home
 
 ## Increment1
