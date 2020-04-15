@@ -185,7 +185,7 @@ summary of word-count by Hive:
 | normal | 53236 |
 | spam | 13908 |
 | abusive | 26825 |
-| hateful Lyu | 4848  | 
+| hateful  | 4848  | 
 
 Also, we used MapReduce -----------to be completed------------
 
