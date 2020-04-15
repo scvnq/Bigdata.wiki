@@ -89,11 +89,24 @@ After we get text data, we implement key words to visualize most popular words i
 
 - Key-words Code:
 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/keywords-code.png)
+
 - Output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/wordcloud.png)
 
 You can see that a lot of abusive and hateful terms in the figure above, we are planning to implement a model to classify such tweets.
+
+We are also interested in knowing more about what hashtags are trending in tweets that have abusive terms, we use hashtags dataset we extracted during data cleaning to find out the top 20 hashtags mentioned in tweets.
+
+-code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtagscode.png)
+
+-output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtaga.png)
+  
 
 ### Preliminary Results
 
