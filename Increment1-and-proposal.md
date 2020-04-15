@@ -150,7 +150,7 @@ Perform queries to get number of tweets for each label:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.32.03%20PM.png)
 
-output:
+Output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.31.32%20PM.png)
 
@@ -158,7 +158,7 @@ output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.36.43%20PM.png)
 
-output:
+Output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.37.46%20PM.png)
 
@@ -166,7 +166,7 @@ output:
  
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.38.37%20PM.png)
 
-output:
+Output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.39.16%20PM.png)
 
@@ -174,7 +174,7 @@ output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.40.12%20PM.png)
 
-output:
+Output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.40.51%20PM.png)
 
