@@ -187,7 +187,7 @@ summary of word-count by Hive:
 | abusive | 26825 |
 | hateful  | 4848  | 
 
-Also, we used MapReduce -----------to be completed------------
+----
 
 **2. Responsibility (Task, Person)**
 
@@ -214,18 +214,16 @@ Also, we used MapReduce -----------to be completed------------
 
 **1. Description**
 
+We are planning to implement Classification Model to identify tweets type, we believe that machine learning could help us to prevent the spread of heat speech in social media platforms. Also, we are planning to discover the hidden semantic structures in the tweets text. To do that we will use topic modeling algorithms in Apache Spark MLib. Or goal in the next part of the project is to classify text in a tweet to a specific class, and build a list of corpus per class. 
+   
 **2. Responsibility (Task, Person)**
 
 | Student Name | Task |
 | :------: | :------: | 
-| Chen Sun |  |
-| Muhammed Mohzary |  |
-| Tiancheng Xie |  |
-| Jiaqing Lyu |  | 
-
-
-**3. Issues/Concerns**
-
+| Chen Sun | Topic Modeling using Apache Spark |
+| Muhammed Mohzary | Topic Modeling using Apache Spark |
+| Tiancheng Xie | Tweets Classification using Apache Spark  |
+| Jiaqing Lyu | Tweets Classification using Apache Spark   | 
 
 ***
 
