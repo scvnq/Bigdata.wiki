@@ -106,7 +106,17 @@ We are also interested in knowing more about what hashtags are trending in tweet
 -output:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtaga.png)
-  
+
+We perform a query to find out number of tweets for each label:
+
+- Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/perlabelcode.png)
+
+
+-Output:
+ 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtaga.png)
 
 ### Preliminary Results
 
@@ -131,7 +141,7 @@ Also, we used MapReduce -----------to be completed------------
 | Student Name | Task |
 | :------: | :------: | 
 | Chen Sun | Hive |
-| Muhammed Mohzary | Data cleaning using Apache Spark, find Keywords, find top 20 hashtags |
+| Muhammed Mohzary | Data cleaning using Apache Spark, find Keywords, find top 20 hashtags, find number of tweets per label |
 | Tiancheng Xie | MapReduce, word Count |
 | Jiaqing Lyu | MapReduce, word Count | 
 
