@@ -2,13 +2,12 @@
 
 ### Team5:
 
-**Chen Sun: 16**
-
-**Jiaqing Lyu: 10**
-
-**Tiancheng Xie: 18**
-
-**Muhammad Ali H Mohzary: 13**
+| Student Name | Class ID | Lab ID | Email | 
+| :------: | :------: | :------: | :------: | 
+| Chen Sun | 16 |  5 | scvnq@mail.umkc.edu | 
+| Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu | Task 2 |
+| Tiancheng Xie | 18 |  5 | xtc569@mail.umkc.edu  | 
+| Jiaqing Lyu | 10 |  5 | ljn29@mail.umkc.edu  | 
 
 
 ## Project proposal
