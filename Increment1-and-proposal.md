@@ -50,6 +50,8 @@ https://sites.google.com/view/icwsm2020datachallenge/home
 
 ### Dataset
 
+In this project we used Twitter abusive behavior dataset [1] which is published in the 12th International AAAI Conference on Web and Social Media. The dataset consists of two files. First file consists of 100K labeled tweets. It has 3 columns which are tweets text, label and  the number of majority annotators. The second file consists of tweets id and occurrences of Tweet in the dataset. As mentioned before, Tweets are labeled based on the content into 4 categories normal, abusive, spam, and hateful.
+
 ### Detail design of Features
 
 ### Analysis
