@@ -84,6 +84,17 @@ First, we used Apache Spark to clean the dataset and perform some analysis using
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/togettextonly.png)
 
+
+After we get text data, we implement key words to visualize most popular words in tweets. 
+
+- Key-words Code:
+
+- Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/wordcloud.png)
+
+You can see that a lot of abusive and hateful terms in the figure above, we are planning to implement a model to classify such tweets.
+
 ### Preliminary Results
 
 ### Project Management
