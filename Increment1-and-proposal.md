@@ -53,9 +53,16 @@ In this project we used Twitter abusive behavior dataset [1] which is published 
 
 ### Detail design of Features
 
-### Analysis
+We have labeled dataset, we will create classification model using machine learning algorithms that are available in Apache Spark MLib. Our goal is to identify whether a tweet is an abuse or a non-abuse based on the keyword that will help social media platform to filter abusive tweets before users post them in their platforms.
 
-### Implementation
+Provide visualization about interesting findings after we complete the analysis stage.
+
+Clean dataset and extract as much as possible of data from the tweets text such as tags, user names, and links.
+
+User various big data technologies such as map-reduce, hive and Apache Spark. 
+
+
+### Implementation and Analysis
 
 First, we used Apache Spark to clean the dataset and perform some analysis using Apache Spark SQL and Data Frames.
 
