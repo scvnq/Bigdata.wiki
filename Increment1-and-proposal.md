@@ -77,12 +77,13 @@ Also, we used MapReduce -----------to be completed------------
 
 1. Responsibility (Task, Person)
 
-| Student Name | Task | 
-| :------: | | :------: | 
-| Chen Sun | Hive | 
-| Muhammed Mohzary | Find dataset; clean data; find keywords using word clouds; using Apache Spark |
-| Tiancheng Xie | MapReduce |
-| Jiaqing Lyu | Map Reduce | 
+| Student Name | Task |
+| :------: | :------: | 
+| Chen Sun | 16 |
+| Muhammed Mohzary | 13 |
+| Tiancheng Xie | 18 |
+| Jiaqing Lyu | 10 | 
+
 
 
 2. Contributions (members/percentage)
