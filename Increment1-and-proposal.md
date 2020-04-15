@@ -75,9 +75,17 @@ Also, we used Hive--------to be completed-------
 
 Also, we used MapReduce -----------to be completed------------
 
-*         Responsibility (Task, Person)
+1. Responsibility (Task, Person)
 
-*         Contributions (members/percentage)
+  | Student Name | Task | 
+| :------: | | :------: | 
+| Chen Sun | Hive | 
+| Muhammed Mohzary | Find dataset; clean data; find keywords using word clouds; using Apache Spark |
+| Tiancheng Xie | MapReduce |
+| Jiaqing Lyu | Map Reduce | 
+
+
+2. Contributions (members/percentage)
 
 ##     Work to be completed
 
