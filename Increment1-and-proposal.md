@@ -116,7 +116,7 @@ We perform a query to find out number of tweets for each label:
 
 -Output:
  
-![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtaga.png)
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/numberoftweets.png)
 
 ### Preliminary Results
 
