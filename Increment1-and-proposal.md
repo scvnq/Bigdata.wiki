@@ -163,6 +163,14 @@ Also, we used MapReduce -----------to be completed------------
 
 **2. Responsibility (Task, Person)**
 
+| Student Name | Task |
+| :------: | :------: | 
+| Chen Sun |  |
+| Muhammed Mohzary |  |
+| Tiancheng Xie |  |
+| Jiaqing Lyu |  | 
+
+
 **3. Issues/Concerns**
 
 
