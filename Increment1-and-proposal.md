@@ -93,7 +93,7 @@ After we get text data, we implement key words to visualize most popular words i
 
 - Output:
 
-![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/wordcloud.png)
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/IMG_0645.JPG)
 
 You can see that a lot of abusive and hateful terms in the figure above, we are planning to implement a model to classify such tweets.
 
