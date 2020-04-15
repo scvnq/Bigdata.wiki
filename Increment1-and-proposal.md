@@ -52,8 +52,6 @@ https://sites.google.com/view/icwsm2020datachallenge/home
 
 In this project we used Twitter abusive behavior dataset [1] which is published in the 12th International AAAI Conference on Web and Social Media. The dataset consists of two files. First file consists of 100K labeled tweets. It has 3 columns which are tweets text, label and  the number of majority annotators. The second file consists of tweets id and occurrences of Tweet in the dataset. As mentioned before, Tweets are labeled based on the content into 4 categories normal, abusive, spam, and hateful.
 
-After we clean the date we used Apache Spark to find keywords in our dataset and visualize them using word cloud module. Also, we perform queries to do data analysis using Apache Spark SQL. We used generated hashtags dataset we created during data cleaning to show the top 20 hashtags mentioned in tweets.
-
 ### Detail design of Features
 
 ### Analysis
@@ -70,6 +68,12 @@ After we clean the date we used Apache Spark to find keywords in our dataset and
 
 1. Description:
    In the increment 1, we started by cleaning data using Apache Spark SQL and DataFrames. We used PySpark to import dataset and perform cleaning. From the Tweets dataset we extract links, hashtags, and username. We generate separate dataset file for each one. To do that we used twitter-text-python module [2] which helps parse tweet texts and extract data from them.  
+
+After we clean the date we used Apache Spark to find keywords in our dataset and visualize them using word cloud module. Also, we perform queries to do data analysis using Apache Spark SQL. We used generated hashtags dataset we created during data cleaning to show the top 20 hashtags mentioned in tweets.
+
+Also, we used Hive--------to be completed-------
+
+Also, we used MapReduce -----------to be completed------------
 
 *         Responsibility (Task, Person)
 
