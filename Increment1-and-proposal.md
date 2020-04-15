@@ -66,7 +66,7 @@ In this project we used Twitter abusive behavior dataset [1] which is published 
 
 ##     Work completed:
 
-1. Description:
+**1. Description:**
    In the increment 1, we started by cleaning data using Apache Spark SQL and DataFrames. We used PySpark to import dataset and perform cleaning. From the Tweets dataset we extract links, hashtags, and username. We generate separate dataset file for each one. To do that we used twitter-text-python module [2] which helps parse tweet texts and extract data from them.  
 
 After we clean the date we used Apache Spark to find keywords in our dataset and visualize them using word cloud module. Also, we perform queries to do data analysis using Apache Spark SQL. We used generated hashtags dataset we created during data cleaning to show the top 20 hashtags mentioned in tweets.
@@ -75,7 +75,7 @@ Also, we used Hive--------to be completed-------
 
 Also, we used MapReduce -----------to be completed------------
 
-1. Responsibility (Task, Person)
+**2. Responsibility (Task, Person)**
 
 | Student Name | Task |
 | :------: | :------: | 
@@ -86,7 +86,7 @@ Also, we used MapReduce -----------to be completed------------
 
 
 
-2. Contributions (members/percentage)
+**3. Contributions (members/percentage)**
 
 | Student Name | percentage |
 | :------: | :------: | 
@@ -98,11 +98,14 @@ Also, we used MapReduce -----------to be completed------------
 
 ##     Work to be completed
 
-*         Description
+**1. Description**
 
-*         Responsibility (Task, Person)
+**2. Responsibility (Task, Person)**
 
-*         Issues/Concerns
+**3. Issues/Concerns**
+
+
+***
 
 ### References/Bibliography:
 
