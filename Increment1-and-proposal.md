@@ -132,7 +132,7 @@ In the increment 1, we started by cleaning data using Apache Spark SQL and DataF
 
 After we clean the date we used Apache Spark to find keywords in our dataset and visualize them using word cloud module. Also, we perform queries to do data analysis using Apache Spark SQL. We used generated hashtags dataset we created during data cleaning to show the top 20 hashtags mentioned in tweets.
 
-Also, we used Hive.
+
 
 **1.1 Hive work**
 
@@ -214,7 +214,7 @@ summary of word-count by Hive:
 
 **1. Description**
 
-We are planning to implement Classification Model to identify tweets type, we believe that machine learning could help us to prevent the spread of heat speech in social media platforms. Also, we are planning to discover the hidden semantic structures in the tweets text. To do that we will use topic modeling algorithms in Apache Spark MLib. Or goal in the next part of the project is to classify text in a tweet to a specific class, and build a list of corpus per class. 
+We are planning to implement Classification Model to identify tweets type, we believe that machine learning could help us to prevent the spread of heat speech in social media platforms. Also, we are planning to discover the hidden semantic structures in the tweets text. To do that, we will use topic modeling algorithms in Apache Spark MLib and natural language processing techniques. Our goal in the next part of the project is to classify text in a tweet to a specific class, and build a list of corpus per class. 
    
 **2. Responsibility (Task, Person)**
 
