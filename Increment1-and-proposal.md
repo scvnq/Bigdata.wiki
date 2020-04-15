@@ -58,6 +58,20 @@ In this project we used Twitter abusive behavior dataset [1] which is published 
 
 ### Implementation
 
+First, we used Apache Spark to clean the dataset and perform some analysis using Apache Spark SQL and Data Frames.
+
+- Import dataset using Apache Spark read method:
+
+- To generate an unique id for each tweets:
+
+- To extract hashtags from tweet texts:
+
+- To extract urls for tweet texts:
+
+- To extract username from tweets texts:
+
+- To remove links and hashtags from text to return text only:
+
 ### Preliminary Results
 
 ### Project Management
