@@ -59,7 +59,7 @@ Provide visualization about interesting findings after we complete the analysis 
 
 Clean dataset and extract as much as possible of data from the tweets text such as tags, user names, and links.
 
-User various big data technologies such as map-reduce, hive and Apache Spark. 
+Using various big data technologies such as map-reduce, hive and Apache Spark. 
 
 
 ### Implementation and Analysis
