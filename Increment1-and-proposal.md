@@ -66,7 +66,8 @@ In this project we used Twitter abusive behavior dataset [1] which is published 
 
 ##     Work completed:
 
-*         Description
+*         Description:
+           In the increment 1, we started by cleaning data using Apache Spark SQL and DataFrames. We used PySpark to import dataset and perform cleaning. From the Tweets dataset we extract links, hashtags, and username. We generate separate dataset file for each one. To do that we used twitter-text-python module [2] which helps parse tweet texts and extract data from them.  
 
 *         Responsibility (Task, Person)
 
@@ -84,4 +85,4 @@ In this project we used Twitter abusive behavior dataset [1] which is published 
 
 [1]. Founta, Antigoni Maria, et al. "Large scale crowdsourcing and characterization of twitter abusive behavior." Twelfth International AAAI Conference on Web and Social Media. 2018.
 
-[2].
+[2]. twitter-text-python: https://github.com/edmondburnett/twitter-text-python
