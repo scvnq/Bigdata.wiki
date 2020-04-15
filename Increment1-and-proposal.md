@@ -80,6 +80,6 @@ https://sites.google.com/view/icwsm2020datachallenge/home
 
 ### References/Bibliography:
 
-[1].
+[1]. Founta, Antigoni Maria, et al. "Large scale crowdsourcing and characterization of twitter abusive behavior." Twelfth International AAAI Conference on Web and Social Media. 2018.
 
 [2].
