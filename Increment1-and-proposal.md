@@ -47,3 +47,39 @@ Ignore abuse tweets by filter.
 https://sites.google.com/view/icwsm2020datachallenge/home
 
 ## Increment1
+
+### Dataset
+
+### Detail design of Features
+
+### Analysis
+
+### Implementation
+
+### Preliminary Results
+
+### Project Management
+
+##   Implementation status report 
+
+##     Work completed:
+
+*         Description
+
+*         Responsibility (Task, Person)
+
+*         Contributions (members/percentage)
+
+##     Work to be completed
+
+*         Description
+
+*         Responsibility (Task, Person)
+
+*         Issues/Concerns
+
+### References/Bibliography:
+
+[1].
+
+[2].
