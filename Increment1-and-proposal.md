@@ -62,15 +62,27 @@ First, we used Apache Spark to clean the dataset and perform some analysis using
 
 - Import dataset using Apache Spark read method:
 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/datacleaning1.png)
+
 - To generate an unique id for each tweets:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/cleanning%202.png)
 
 - To extract hashtags from tweet texts:
 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/gettags.png)
+
 - To extract urls for tweet texts:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/geturls.png)
 
 - To extract username from tweets texts:
 
-- To remove links and hashtags from text to return text only:
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/getusername.png)
+
+- To remove links and hashtags from text using regex:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/togettextonly.png)
 
 ### Preliminary Results
 
