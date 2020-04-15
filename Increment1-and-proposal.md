@@ -132,7 +132,60 @@ In the increment 1, we started by cleaning data using Apache Spark SQL and DataF
 
 After we clean the date we used Apache Spark to find keywords in our dataset and visualize them using word cloud module. Also, we perform queries to do data analysis using Apache Spark SQL. We used generated hashtags dataset we created during data cleaning to show the top 20 hashtags mentioned in tweets.
 
-Also, we used Hive--------to be completed-------
+Also, we used Hive.
+
+**1.1 Hive work**
+
+Create table named Twitter and load the Twitter dataset from the local in the Hive. 
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%207.46.46%20PM.png)
+
+Next, we list the 20 information from the table.
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%2010.34.58%20PM.png)
+
+Perform queries to get number of tweets for each label:
+
+1.1.1 label=nomal
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.32.03%20PM.png)
+
+output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.31.32%20PM.png)
+
+1.1.2 label=spam
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.36.43%20PM.png)
+
+output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.37.46%20PM.png)
+
+1.1.3 label=abusive 
+ 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.38.37%20PM.png)
+
+output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.39.16%20PM.png)
+
+1.1.4 label=hateful
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.40.12%20PM.png)
+
+output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.40.51%20PM.png)
+
+summary of word-count by Hive:
+ 
+| Label| number |
+| :------: | :------: | 
+| normal | 53236 |
+| spam | 13908 |
+| abusive | 26825 |
+| hateful Lyu | 4848  | 
 
 Also, we used MapReduce -----------to be completed------------
 
