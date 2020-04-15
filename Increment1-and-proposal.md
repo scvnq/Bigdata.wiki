@@ -79,14 +79,22 @@ Also, we used MapReduce -----------to be completed------------
 
 | Student Name | Task |
 | :------: | :------: | 
-| Chen Sun | 16 |
-| Muhammed Mohzary | 13 |
-| Tiancheng Xie | 18 |
-| Jiaqing Lyu | 10 | 
+| Chen Sun | Hive |
+| Muhammed Mohzary | Data cleaning using Apache Spark, find Keywords, find top 20 hashtags |
+| Tiancheng Xie | MapReduce, word Count |
+| Jiaqing Lyu | MapReduce  | 
 
 
 
 2. Contributions (members/percentage)
+
+| Student Name | percentage |
+| :------: | :------: | 
+| Chen Sun | 25% |
+| Muhammed Mohzary | 25% |
+| Tiancheng Xie | 25% |
+| Jiaqing Lyu | 25%  | 
+
 
 ##     Work to be completed
 
