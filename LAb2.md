@@ -91,3 +91,6 @@ With GraphFrames, I can easily search for patterns within graphs, find important
 | Muhammed Mohzary | 25% |
 | Tiancheng Xie | 25% |
 | Jiaqing Lyu | 25%  | 
+
+**References:**
+https://github.com/graphframes/graphframes/blob/master/docs/user-guide.md
