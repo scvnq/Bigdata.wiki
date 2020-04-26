@@ -82,3 +82,12 @@ Because it takes very long time and big memory to run all the page rankings, I o
 **State importance of using graphx on the chosen dataset**
 
 With GraphFrames, I can easily search for patterns within graphs, find important vertices, and more. It is powerful, GraphFrames allow users to phrase queries in the familiar, powerful APIs of Spark SQL and DataFrames.GraphFrames are very effective when dealing with large amounts of data.
+
+### Contributions (members/percentage)
+
+| Student Name | percentage |
+| :------: | :------: | 
+| Chen Sun | 25% |
+| Muhammed Mohzary | 25% |
+| Tiancheng Xie | 25% |
+| Jiaqing Lyu | 25%  | 
