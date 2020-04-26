@@ -93,4 +93,5 @@ With GraphFrames, I can easily search for patterns within graphs, find important
 | Jiaqing Lyu | 25%  | 
 
 **References:**
+
 https://github.com/graphframes/graphframes/blob/master/docs/user-guide.md
