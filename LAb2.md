@@ -2,7 +2,7 @@
 | :------: | :------: | :------: | :------: | :------: |
 | Tiancheng Xie | 18 |  5 | xtc569@mail.umkc.edu | Task 1 |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu | Task 2 |
-| Jiaqing Ly | 10 |  5 | ljn29@mail.umkc.edu  | Task 3|
+| Jiaqing Lyu | 10 |  5 | ljn29@mail.umkc.edu  | Task 3|
 | Chen Sun| 16 |  5 | scvnq@mail.umkc.edu | Task 4 |
 
 ### Task1 by Tiancheng Xie
