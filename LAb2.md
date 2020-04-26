@@ -73,11 +73,13 @@ show vertex in degree and vertex out degree
 
 **Perform Page Rank**
 
-Because it takes very long time and big memory to run all the page rankings, I only ran 200 with vertices
+Because it takes very long time and so big memory to run all the page rankings, I only ran 2000 with vertices
 
 ![](https://github.com/scvnq/Bigdata/blob/master/Lab2/task4/4.png)
 
 **Result:**
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/task4/Screen%20Shot%202020-04-26%20at%206.25.23%20PM.png)
 
 **State importance of using graphx on the chosen dataset**
 
