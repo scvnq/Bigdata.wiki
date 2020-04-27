@@ -14,7 +14,23 @@
 
 
 ### Task3 by Jiaqing Lyu
+**Goal:** 
+Use Tweets Streaming API to collect tweets and do word-count on the data:
 
+**1. The tweets streaming API Key:**
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Lab2_part3/ScreenShot/API.jpg)
+
+**2. Use the API to collect tweets related to "Coronavirus" and "COVID":**
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Lab2_part3/ScreenShot/streamer.jpg)
+**result tweets:**
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Lab2_part3/ScreenShot/tweets.jpg)
+ 
+**3. Use spark dataframe to select the text part of the tweets and write them down as the dataset**
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Lab2_part3/ScreenShot/getText.jpg)
+**result text:
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Lab2_part3/ScreenShot/text.jpg)
+**4. Do the word-count:**
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Lab2_part3/ScreenShot/word-count.jpg)
 
 
 
