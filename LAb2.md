@@ -9,11 +9,14 @@
 
 
 
+***
+
 ### Task2 by Muhammed Mohzar
 
-The main goal of task 2 is to use Spark RDD, Spark SQL, and Spark Data Frames to perform analysis on the FIFA World Cups dataset which consists of 3 CSV files. This use case is divided into three parts, part 1 aims to create data frames out of CSV files in the dataset, part 2 aims two perform 10 intuitive queries in the dataset, part 3 aims to perform 5 queries in the dataset using RDD and Data Frames.
+The main goal of task 2 is to use Spark RDD, Spark SQL, and Spark Data Frames to perform analysis on the FIFA World Cups dataset which consists of 3 CSV files. This use case is divided into three parts, part 1 aims to create data frames out of CSV files in the dataset, part 2 aims to perform 10 intuitive queries in the dataset, part 3 aims to perform 5 queries in the dataset using RDD and Data Frames.
 
 **Dataset**
+
 FIFA World Cups dataset can be found in this link:
  
 https://github.com/scvnq/Bigdata/tree/master/Lab2/Task2/Dataset/fifa-world-cup
@@ -36,9 +39,111 @@ For this lab, I used WorldCupMatches in part 2 and  WorldCups in part 3.
 2.WorldCups data frame schema and first 5 records:
 
 ![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/1-cups-dataset-output.png)
- 
+
+**Part(2):** To perform 10 intuitive queries in the World Cups Matches dataset
+
+_**Query(1):**_ To find how many matches USA team wins when it plays as Home team and group number of wins by Away team
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query1-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query1-output.png)
+
+_**Query(2):**_ to find out a list of matches that played on Camp Nou stadium, one of the most famous places in the world
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query2-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query2-output.png)
+
+_**Query(3):**_ to find out a number of matches for each stadium:
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query3-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query3-output.png)
+
+_**Query(4):**_ to find out matches Brazil and Germany national teams played together
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query4-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query4-output.png)
+
+_**Query(5):**_ to find out the match with the maximum number of attendance
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query5-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query5-output.png)
+
+_**Query(6):**_ To find out the average number of Attendance for each stadium
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query6-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query6-output.png)
+
+_**Query(7):**_ To find out the match with minimum number of attendance
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query7-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query7-output.png)
+
+_**Query(8):**_ To Find out how many times city hosted the final of the world cup
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query8-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query8-output.png)
+
+_**Query(9):**_ To find out a list of a stadium that hosted final matches
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query9-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query9-output.png)
+
+_**Query(10):**_ To find out a list of final matches and show some details about each match
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query10-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query10-output.png)
 
 
+***
 
 ### Task3 by Jiaqing Lyu
 **Goal:** 
