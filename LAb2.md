@@ -6,10 +6,57 @@
 | Chen Sun| 16 |  5 | scvnq@mail.umkc.edu | Task 4 |
 
 ### Task1 by Tiancheng Xie
+* Finding facebook common friends using apache spark. In this approach we find common friends between people. If we take any basic friend list of 4 persons such as person friends Moh ,Tian ,Sun,Lyu
 
+* Tian             Sun, Lyu
+
+* Moh              Tian, Lyu
+
+* Lyu             Tian, Sun
+
+* Here we can see that A has B, Sun and Lyu in her friends list and Tian has Sun and Lyu in their friends list. Now the common friend between Moh and Tian are Sun, Lyu. As explained, we compute in the same manner for the rest of the persons present above.
+
+* This phases are done in two parts that is mapper and reducer phase. In the mapper function, first the line is splited by using " ". in mapper phase we give each friend its key and value. Here the slice method is used on words and it takes start and end index and will return the new collection with elements that are within the start and end index range which is taken from 1 to words size. From there the mapping starts and are passed on to the reducer phase.
+
+* Next comes the reducer phase where the data is grouped based on the key values.Then the list is produced and we get the mutual friends. Here accumulator is used to intersect the data and find mutual friends.
+
+* In the last the loaded dataset is given to the file and run the mapper and reducer functions and the output data is stored into the another file.
+
+
+## DATASETS USED
+* no specific input files are used, just tested and ensure the correctness of the algorithm
+
+### WORKFLOW
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/1.JPG)
+
+### MAPPER PHASE
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/2.JPG)
+
+### REDUCER PHASE
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/3.JPG)
+
+### MAIN CLASS
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/4.JPG)
+
+### PARAMETERS
+### INPUT
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/ip.JPG)
+
+### OUTPUT
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/op.JPG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/opfile.JPG)
+
+### CONFIGURATIONS
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/raw/master/LAB-2/FRIENDS/DOCUMENTATION/build.JPG)
+
+### CONCLUSION
+* Time difference is present here and spark in Scala programs saves time and runs faster rather than the traditional map reduce program.
 
 
 ***
+
+
 
 ### Task2: by Muhammed Mohzary
 
