@@ -11,7 +11,7 @@
 
 ***
 
-### Task2 by Muhammed Mohzar
+### Task2: by Muhammed Mohzary
 
 The main goal of task 2 is to use Spark RDD, Spark SQL, and Spark Data Frames to perform analysis on the FIFA World Cups dataset which consists of 3 CSV files. This use case is divided into three parts, part 1 aims to create data frames out of CSV files in the dataset, part 2 aims to perform 10 intuitive queries in the dataset, part 3 aims to perform 5 queries in the dataset using RDD and Data Frames.
 
@@ -142,6 +142,67 @@ _**Query(10):**_ To find out a list of final matches and show some details about
 
 ![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/2-query10-output.png)
 
+
+**Part(3):** To perform 5 queries in the World Cups dataset using RDD and Data Frames
+
+_**Query(1):**_   To find out Country hosted World Cup in 2014 
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query1-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query1-output.png)
+
+_**Query(2):**_  To find a list of winning teams and year
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query2-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query2-output1.png)
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query2-output2.png)
+
+_**Query(3):**_ To find out a list of World Cups where GoalsScored is greater than 150
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query3-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query3-output1.png)
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query3-output2.png)
+
+_**Query(4):**_ To find out a list of World Cups where Winner is Brazil and the Runners-up is Germany
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query4-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query4-output.png)
+
+_**Query(5):**_ To show how many matches had Argentina played and won
+
+-Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query5-code.png)
+
+-Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/3-query5-output.png)
+
+
+-Source Code for task2 can be found here:
+
+https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Source/FIFAWorldCup/src/test/scala/FIFAWorldCup.scala
 
 ***
 
