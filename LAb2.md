@@ -11,6 +11,33 @@
 
 ### Task2 by Muhammed Mohzar
 
+The main goal of task 2 is to use Spark RDD, Spark SQL, and Spark Data Frames to perform analysis on the FIFA World Cups dataset which consists of 3 CSV files. This use case is divided into three parts, part 1 aims to create data frames out of CSV files in the dataset, part 2 aims two perform 10 intuitive queries in the dataset, part 3 aims to perform 5 queries in the dataset using RDD and Data Frames.
+
+**Dataset**
+FIFA World Cups dataset can be found in this link:
+ 
+https://github.com/scvnq/Bigdata/tree/master/Lab2/Task2/Dataset/fifa-world-cup
+
+The first CSV file is WorldCupMatches, it represents some information about World Cups matches such as national teams' names, stage, stadium, city, goals, and number of attendance for each match. The second file is WorldCups it provides brief information about every world cup from 1930 to 2014. Examples of attributes in the WorldCups are year, country, winner, runners up, third-place team name, and the number of attendance.
+
+For this lab, I used WorldCupMatches in part 2 and  WorldCups in part 3. 
+
+**Part 1:** To import data from CSV file and create data frames:
+
+-Code:
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/1-import-datasets.png)
+
+-Output:
+
+1.WorldCupMatches data frame schema and first 5 records:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/1-matches-datasets-output.png)
+
+2.WorldCups data frame schema and first 5 records:
+
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/Task2/Documentation/1-cups-dataset-output.png)
+ 
+
 
 
 ### Task3 by Jiaqing Lyu
