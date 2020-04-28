@@ -5,6 +5,11 @@
 | Jiaqing Lyu | 10 |  5 | ljn29@mail.umkc.edu  | Task 3|
 | Chen Sun| 16 |  5 | scvnq@mail.umkc.edu | Task 4 |
 
+### Video Links:
+
+Task1:https://youtu.be/HpCd-mumXcM
+
+
 ### Task1 by Tiancheng Xie
 * Finding facebook common friends using apache spark. In this approach we find common friends between people. If we take any basic friend list of 4 persons such as person friends Moh ,Tian ,Sun,Lyu
 
