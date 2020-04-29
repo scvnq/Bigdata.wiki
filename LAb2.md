@@ -344,6 +344,7 @@ Because it takes very long time and so big memory to run all the page rankings, 
 
 ![](https://github.com/scvnq/Bigdata/blob/master/Lab2/task4/Screen%20Shot%202020-04-26%20at%206.25.23%20PM.png)
 
+![](https://github.com/scvnq/Bigdata/blob/master/Lab2/task4/5.png)
 **State importance of using graphx on the chosen dataset**
 
 With GraphFrames, I can easily search for patterns within graphs, find important vertices, and more. It is powerful, GraphFrames allow users to phrase queries in the familiar, powerful APIs of Spark SQL and DataFrames.GraphFrames are very effective when dealing with large amounts of data.
