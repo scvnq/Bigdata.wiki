@@ -359,4 +359,10 @@ With GraphFrames, I can easily search for patterns within graphs, find important
 
 **References:**
 
-https://github.com/graphframes/graphframes/blob/master/docs/user-guide.md
+[1]. RDD Programming Guide: https://spark.apache.org/docs/latest/rdd-programming-guide.html
+
+[2]. Introduction to DataFrames - Scala: https://docs.databricks.com/spark/latest/dataframes-datasets/introduction-to-dataframes-scala.html
+
+[3]. FIFA World Cup Dataset: https://www.kaggle.com/abecklas/fifa-world-cup
+
+[4]. Graph Frames: https://github.com/graphframes/graphframes/blob/master/docs/user-guide.md
