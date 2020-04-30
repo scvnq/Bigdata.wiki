@@ -262,7 +262,9 @@ Our project is based on (Large Scale Crowdsourcing and Characterization of Twitt
 
 _**1. Architecture Diagram**_ 
 
-with explanation
+![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/_Architecture-Diagram.png)
+
+As shown in the figure, we start this project by performing data cleaning we used Apache Spark SQL and DataFrame fro this part. Then, text data preprocessing, we used NLTK with Pyspark to perform the following steps: Tokenization, Part of Speech tagging, Lemmatization, and Stopwords Removal. Next, data modeling, in this part we are planning to perform feature extraction and model our text data to perform classification using Machine learning supervised algorithms.
 
 _**2. Workflow Diagram**_
 
