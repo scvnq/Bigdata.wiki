@@ -268,9 +268,13 @@ As shown in the figure, we start this project by performing data cleaning we use
 
 _**2. Workflow Diagram**_
 
- with explanation
+![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/_Workflow-Diagram.png)
+
+This our project workflow. First of all, we pick the dataset. Then, we perform data cleaning on the dataset using Apache Spark SQL and DataFrames. Next, we used cleaned dataset with 3 different technologies. MapReduce to perform word counts on text, URLs, hashtags, and usernames. Hive to perform queries. Finally, Spark MLlib to perform classification on text data. But before classification, we used NLTK to process the text dataset using natural language processing techniques.
 
 ### Dataset
+
+In this project, we used Twitter abusive behavior dataset [1] which is published in the 12th International AAAI Conference on Web and Social Media. The dataset consists of two files. The first file consists of 100K labeled tweets. It has 3 columns which are tweets text, label, and the number of majority annotators. The second file consists of tweets id and occurrences of Tweets in the dataset. As mentioned before, Tweets are labeled based on the content into 4 categories normal, abusive, spam, and hateful.
 
 ### Analysis of data 
 
@@ -284,7 +288,7 @@ _**2. Graph model**_
 
 ### Project Management
 
-_**1. Implementation status report **_
+_**1. Implementation status report **_
 
 * _**Work completed(should be >= 85%):**_ 
 
