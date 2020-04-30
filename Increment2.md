@@ -222,7 +222,7 @@ summary of word-count by Hive:
 
 **1. Description**
 
-We are planning to implement Classification Model to identify tweets type, we believe that machine learning could help us to prevent the spread of heat speech in social media platforms. Also, we are planning to discover the hidden semantic structures in the tweets text. To do that, we will use topic modeling algorithms in Apache Spark MLib and natural language processing techniques. Our goal in the next part of the project is to classify text in a tweet to a specific class, and build a list of corpus per class. 
+We are planning to implement Classification Model to identify tweets type, we believe that machine learning could help us to prevent the spread of heat speech in social media platforms. Also, we are planning to discover the hidden semantic structures in tweets text. To do that, we will use topic modeling algorithms in Apache Spark MLib and natural language processing techniques. Our goal in the next part of the project is to classify text in a tweet to a specific class, and build a list of corpus per class. 
    
 **2. Responsibility (Task, Person)**
 
@@ -296,21 +296,45 @@ In increment 2, we are preparing our text dataset to perform classification usin
 
 ### Project Management
 
-_**1. Implementation status report **_
-
 * _**Work completed(should be >= 85%):**_ 
+
+
 
 * _**Description**_
 
 * _**Responsibility (Task, Person)**_
+
+| Student Name | Task |
+| :------: | :------: | 
+| Chen Sun | Hive, Text data preprocessing using NLTK, text data modeling|
+| Muhammed Mohzary | Data cleaning using Apache Spark, find Keywords, find top 20 hashtags, find number of tweets per label, Text data preprocessing using NLTK |
+| Tiancheng Xie | MapReduce, word Count. Apache Spark MLlib |
+| Jiaqing Lyu | MapReduce, word Count Apache Spark MLlib| 
 
 * _**Contributions (members/percentage)**_
 
+| Student Name | percentage |
+| :------: | :------: | 
+| Chen Sun | 25% |
+| Muhammed Mohzary | 25% |
+| Tiancheng Xie | 25% |
+| Jiaqing Lyu | 25%  | 
+
 * _**Work to be completed**_ 
+
+Our future work will focus on modeling our text data and apply a machine-learning algorithm to perform text classification to assigning tags to tweet according to its content. In the text data modeling, we will focus on feature engineering and dimensionality reduction to help get high classification accuracy. Will will continue using NLTK with the Spark macheine learning library to complete this task.
+ 
 
 * _**Description**_
 
 * _**Responsibility (Task, Person)**_
+
+| Student Name | Task |
+| :------: | :------: | 
+| Chen Sun | Topic Modeling using Apache Spark |
+| Muhammed Mohzary | Topic Modeling using Apache Spark |
+| Tiancheng Xie | Tweets Classification using Apache Spark  |
+| Jiaqing Lyu | Tweets Classification using Apache Spark   | 
 
 ### References/Bibliography
 
