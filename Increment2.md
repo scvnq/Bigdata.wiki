@@ -256,7 +256,7 @@ In increment 1 we choose Twitter Abusive Behavior Dataset [1] which is published
 
 ### Background
 
-Related work for your topic with linked references
+Our project is based on (Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior) paper, link: https://arxiv.org/abs/1802.00393. In this research paper, they used crowdsourcing to annotate a large scale collection of tweets with a set of abuse-related labels. They provide annotated dataset of 100ktweets, which they make publicly available for scientific research that focuses on the offensive, abusive and hateful language in social media platforms.
 
 ### Model
 
