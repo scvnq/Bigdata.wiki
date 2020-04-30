@@ -1,5 +1,7 @@
 # Project: Twitter Abusive Behavior identification
 
+**Increment 2 part is at the bottom of this page**
+
 ### Team5:
 
 | Student Name | Class ID | Lab ID | Email | 
@@ -247,6 +249,10 @@ We are planning to implement Classification Model to identify tweets type, we be
 ## Increment 2
 
 ### Introduction
+
+In increment 2 we used Natural language Processing techniques to process our text dataset in order to perform modeling and classification. In this part of the project, we used Apache Pyspark SQL, Apache Pyspark Data Frames, and Natural Language Toolkit. We implement this part using Python.
+
+In increment 1 we choose Twitter Abusive Behavior Dataset [1] which is published in the 12th International AAAI Conference on Web and Social Media. The dataset consists of 100K labeled tweets. It has 3 columns which are tweets text, label, and the number of majority annotators. Previously, We extracted Hashtags, URLs, and usernames that mentioned in the text of the tweet. So, by the end of increment 1, we created 4 datasets. one dataset for hashtags, another one for username, one more for URLs, and the tweet text dataset. Also, we generate an id for each tweet in our dataset. We have done this part using Spark SQL and Spark DataFrames. We used the Hive to perform some quires on the dataset as well.
 
 ### Background
 
