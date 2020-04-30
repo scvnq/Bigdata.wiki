@@ -278,9 +278,17 @@ In this project, we used Twitter abusive behavior dataset [1] which is published
 
 ### Analysis of data 
 
-_**1. Data Pre-processing**_ 
+_**1. Text Data Pre-processing**_ 
 
-_**2. Graph model**_ 
+In increment 2, we are preparing our text dataset to perform classification using Spark MLlib. In order to do text data preprocessing, we used NLTK with Pyspark to perform the following steps: Tokenization, Part of Speech tagging, Lemmatization, and Stopwords Removal.
+
+1. Tokenization: we used tokenization to divide tweets text up into words and sentences the new list of sentences and words called tokens.
+
+2. Part of Speech tagging: We used lexical categories to classify the words (tokens) in tweets into their parts of speech and labeling them accordingly.
+
+3. Lemmatization: We used lemmatization to reducing words (tokens) to their base root form based on part of speech of a word and the knowledge of the context.
+
+4. Stopwords Removal: To remove the most commonly used words, we remove the word if it is in the list of stop words provided by NLTK.
 
 ### Implementation
 
