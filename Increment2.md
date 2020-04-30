@@ -1,0 +1,296 @@
+# Project: Twitter Abusive Behavior identification
+
+### Team5:
+
+| Student Name | Class ID | Lab ID | Email | 
+| :------: | :------: | :------: | :------: | 
+| Chen Sun | 16 |  5 | scvnq@mail.umkc.edu | 
+| Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu | Task 2 |
+| Tiancheng Xie | 18 |  5 | xtc569@mail.umkc.edu  | 
+| Jiaqing Lyu | 10 |  5 | ljn29@mail.umkc.edu  | 
+
+
+## Project proposal
+
+### Goals and Objectives:
+
+### Motivation: 
+
+There exists a lot of abusive messages on the Internet which can be harmful to people. In order to reduce this kind of messages, we need a filter to detect if a tweet is abusive by considering its content. We want to use a large set of tweets which contains both abusive and non-abusive ones to train a model, so that we can use the model to predict if a tweet is abusive or not.
+
+### Significance
+
+In this project we want to detect abusive tweets so that we can build a filter to ignore them, in order to improve the experience of user.
+
+### Objectives
+
+1.Clean the dataset we got for the twitter. We remove the links, null value and repeat columns .
+
+2.Use MapReduce.
+
+3.Implement some queries using Apache Spark and Hive.
+
+4.Visualizations
+
+5.Use a large set of tweets as a training set, to build a model which is able to identify abusive tweets.
+
+### Features
+Because we use a large dataset as training set, it can be accurate to identify abusive tweets.
+
+The features of our project will include the classification of tweets. When the user input some words or a sentence, the system can identify whether it is an abuse or a non-abuse based on the keyword.
+
+Ignore abuse tweets by filter.
+
+### References:
+
+https://sites.google.com/view/icwsm2020datachallenge/home
+
+## Increment1
+
+### Dataset
+
+In this project we used Twitter abusive behavior dataset [1] which is published in the 12th International AAAI Conference on Web and Social Media. The dataset consists of two files. First file consists of 100K labeled tweets. It has 3 columns which are tweets text, label and  the number of majority annotators. The second file consists of tweets id and occurrences of Tweet in the dataset. As mentioned before, Tweets are labeled based on the content into 4 categories normal, abusive, spam, and hateful.
+
+### Detail design of Features
+
+We have labeled dataset, we will create classification model using machine learning algorithms that are available in Apache Spark MLib. Our goal is to identify whether a tweet is an abuse or a non-abuse based on the keyword that will help social media platform to filter abusive tweets before users post them in their platforms.
+
+Provide visualization about interesting findings after we complete the analysis stage.
+
+Clean dataset and extract as much as possible of data from the tweets text such as tags, user names, and links.
+
+Using various big data technologies such as map-reduce, hive and Apache Spark. 
+
+
+### Implementation and Analysis
+
+First, we used Apache Spark to clean the dataset and perform some analysis using Apache Spark SQL and Data Frames.
+
+- Import dataset using Apache Spark read method:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/datacleaning1.png)
+
+- To generate an unique id for each tweets:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/cleanning%202.png)
+
+- To extract hashtags from tweet texts:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/gettags.png)
+
+- To extract urls for tweet texts:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/geturls.png)
+
+- To extract username from tweets texts:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/getusername.png)
+
+- To remove links and hashtags from text using regex:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/togettextonly.png)
+
+
+After we get text data, we implement key words to visualize most popular words in tweets. 
+
+- Key-words Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/keywords-code.png)
+
+- Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/IMG_0645.JPG)
+
+You can see that a lot of abusive and hateful terms in the figure above, we are planning to implement a model to classify such tweets.
+
+We are also interested in knowing more about what hashtags are trending in tweets that have abusive terms, we use hashtags dataset we extracted during data cleaning to find out the top 20 hashtags mentioned in tweets.
+
+-code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtagscode.png)
+
+-output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/top20hashtaga.png)
+
+We perform a query to find out number of tweets for each label:
+
+- Code:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/perlabelcode.png)
+
+
+-Output:
+ 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/Documentation/numberoftweets.png)
+
+### Preliminary Results
+
+### Project Management
+
+##   Implementation status report 
+
+##     Work completed:
+
+**1. Description:**
+
+In the increment 1, we started by cleaning data using Apache Spark SQL and DataFrames. We used PySpark to import dataset and perform cleaning. From the Tweets dataset we extract links, hashtags, and username. We generate separate dataset file for each one. To do that we used twitter-text-python module [2] which helps parse tweet texts and extract data from them.  
+
+After we clean the date we used Apache Spark to find keywords in our dataset and visualize them using word cloud module. Also, we perform queries to do data analysis using Apache Spark SQL. We used generated hashtags dataset we created during data cleaning to show the top 20 hashtags mentioned in tweets.
+
+
+
+**1.1 Hive work**
+
+Create table named Twitter and load the Twitter dataset from the local in the Hive. 
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%207.46.46%20PM.png)
+
+Next, we list the 20 information from the table.
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%2010.34.58%20PM.png)
+
+Perform queries to get number of tweets for each label:
+
+1.1.1 label=nomal
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.32.03%20PM.png)
+
+Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.31.32%20PM.png)
+
+1.1.2 label=spam
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.36.43%20PM.png)
+
+Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.37.46%20PM.png)
+
+1.1.3 label=abusive 
+ 
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.38.37%20PM.png)
+
+Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.39.16%20PM.png)
+
+1.1.4 label=hateful
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.40.12%20PM.png)
+
+Output:
+
+![](https://github.com/scvnq/Bigdata/blob/master/increment%201/hive/Screen%20Shot%202020-04-14%20at%208.40.51%20PM.png)
+
+summary of word-count by Hive:
+ 
+| Label| number |
+| :------: | :------: | 
+| normal | 53236 |
+| spam | 13908 |
+| abusive | 26825 |
+| hateful  | 4848  | 
+
+----
+
+**2. Responsibility (Task, Person)**
+
+| Student Name | Task |
+| :------: | :------: | 
+| Chen Sun | Hive |
+| Muhammed Mohzary | Data cleaning using Apache Spark, find Keywords, find top 20 hashtags, find number of tweets per label |
+| Tiancheng Xie | MapReduce, word Count |
+| Jiaqing Lyu | MapReduce, word Count | 
+
+
+
+**3. Contributions (members/percentage)**
+
+| Student Name | percentage |
+| :------: | :------: | 
+| Chen Sun | 25% |
+| Muhammed Mohzary | 25% |
+| Tiancheng Xie | 25% |
+| Jiaqing Lyu | 25%  | 
+
+
+##     Work to be completed
+
+**1. Description**
+
+We are planning to implement Classification Model to identify tweets type, we believe that machine learning could help us to prevent the spread of heat speech in social media platforms. Also, we are planning to discover the hidden semantic structures in the tweets text. To do that, we will use topic modeling algorithms in Apache Spark MLib and natural language processing techniques. Our goal in the next part of the project is to classify text in a tweet to a specific class, and build a list of corpus per class. 
+   
+**2. Responsibility (Task, Person)**
+
+| Student Name | Task |
+| :------: | :------: | 
+| Chen Sun | Topic Modeling using Apache Spark |
+| Muhammed Mohzary | Topic Modeling using Apache Spark |
+| Tiancheng Xie | Tweets Classification using Apache Spark  |
+| Jiaqing Lyu | Tweets Classification using Apache Spark   | 
+
+***
+
+### References/Bibliography:
+
+[1]. Founta, Antigoni Maria, et al. "Large scale crowdsourcing and characterization of twitter abusive behavior." Twelfth International AAAI Conference on Web and Social Media. 2018.
+
+[2]. twitter-text-python: https://github.com/edmondburnett/twitter-text-python
+
+
+
+
+***
+
+## Increment 2
+
+### Introduction
+
+### Background
+
+Related work for your topic with linked references
+
+### Model
+
+_**1. Architecture Diagram**_ 
+
+with explanation
+
+_**2. Workflow Diagram**_
+
+ with explanation
+
+### Dataset
+
+### Analysis of data 
+
+_**1. Data Pre-processing**_ 
+
+_**2. Graph model**_ 
+
+### Implementation
+
+### Results
+
+### Project Management
+
+_**1. Implementation status report **_
+
+* _**Work completed(should be >= 85%):**_ 
+
+* _**Description**_
+
+* _**Responsibility (Task, Person)**_
+
+* _**Contributions (members/percentage)**_
+
+* _**Work to be completed**_ 
+
+* _**Description**_
+
+* _**Responsibility (Task, Person)**_
+
+### References/Bibliography
+
