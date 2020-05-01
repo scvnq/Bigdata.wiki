@@ -328,7 +328,7 @@ In increment 2, we are preparing our text dataset to perform classification usin
 
 * _**Work to be completed**_ 
 
-Our future work will focus on modeling our text data and apply a machine-learning algorithm to perform text classification to assigning tags to tweet according to its content. In the text data modeling, we will focus on feature engineering and dimensionality reduction to help get high classification accuracy. Will will continue using NLTK with the Spark macheine learning library to complete this task.
+Our future work will focus on modeling our text data and apply a machine-learning algorithm to perform text classification to assigning tags to tweet according to its content. In the text data modeling, we will focus on feature engineering and dimensionality reduction to help get high classification accuracy. Will will continue using NLTK with the Spark machine learning library to complete this task.
  
 
 * _**Description**_
@@ -344,3 +344,8 @@ Our future work will focus on modeling our text data and apply a machine-learnin
 
 ### References/Bibliography
 
+[1]. Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior: https://arxiv.org/abs/1802.00393
+
+[2]. Natural language processing in Apache Spark using NLTK: https://towardsdatascience.com/natural-language-processing-in-apache-spark-using-nltk-part-1-2-58c68824f660
+
+[3]. Natural Language Toolkit: https://www.nltk.org/
