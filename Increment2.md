@@ -293,6 +293,11 @@ In increment 2, we are preparing our text dataset to perform classification usin
 
 ### Implementation & Results
 
+* Word-Count on the user name, Hashtags and urls: *
+The word-count program:
+![](https://github.com/scvnq/Bigdata/blob/master/increment2/Word_count/ScreenShots/1.jpg)
+The result:
+![](https://github.com/scvnq/Bigdata/blob/master/increment2/Word_count/ScreenShots/2.jpg)
 
 
 ### Project Management
