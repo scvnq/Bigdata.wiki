@@ -298,6 +298,13 @@ In increment 2, we are preparing our text dataset to perform classification usin
 
 * _**Work completed(should be >= 85%):**_ 
 
+|Task| Status |
+| :------: | :------: | 
+| Data Cleaning | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png)|
+| Spark SQL and DataFrames | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) |
+|Hive - to Perform analysis queries| ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) |
+| Map Reduce - word counts | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) | 
+| NLTK For text data pre-processing | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png)| 
 
 
 * _**Description**_
