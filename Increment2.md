@@ -327,11 +327,16 @@ In increment 2, we are preparing our text dataset to perform classification usin
 | Jiaqing Lyu | 25%  | 
 
 * _**Work to be completed**_ 
-
-Our future work will focus on modeling our text data and apply a machine-learning algorithm to perform text classification to assigning tags to tweet according to its content. In the text data modeling, we will focus on feature engineering and dimensionality reduction to help get high classification accuracy. Will will continue using NLTK with the Spark machine learning library to complete this task.
  
+| Work to be completed | Tools |
+| :------: | :------: | 
+| Feature Extraction from Text Data | NLTK, PySpark, SKlearn, Apach Spark MLlib |
+| Text Classifcation | PySpark, Apach Spark MLlib |
+
 
 * _**Description**_
+
+Our future work will focus on modeling our text data and apply a machine-learning algorithm to perform text classification to assigning tags to tweet according to its content. In the text data modeling, we will focus on feature engineering and dimensionality reduction to help get high classification accuracy. Will will continue using NLTK with the Spark machine learning library to complete this task.
 
 * _**Responsibility (Task, Person)**_
 
