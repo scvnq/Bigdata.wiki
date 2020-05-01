@@ -328,7 +328,7 @@ In increment 2, we are preparing our text dataset to perform classification usin
  
 | Work to be completed | Tools |
 | :------: | :------: | 
-| Feature Extraction from Text Data | NLTK, PySpark, SKlearn, Apach Spark MLlib |
+| Feature Extraction from Text Data | NLTK, PySpark, scikit-learn, Apach Spark MLlib |
 | Text Classifcation | PySpark, Apach Spark MLlib |
 
 
