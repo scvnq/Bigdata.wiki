@@ -270,7 +270,7 @@ _**2. Workflow Diagram**_
 
 ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/_Workflow-Diagram.png)
 
-This our project workflow. First of all, we pick the dataset. Then, we perform data cleaning on the dataset using Apache Spark SQL and DataFrames. Next, we used cleaned dataset with 3 different technologies. MapReduce to perform word counts on text, URLs, hashtags, and usernames. Hive to perform queries. Finally, Spark MLlib to perform classification on text data. But before classification, we used NLTK to process the text dataset using natural language processing techniques.
+This is our project workflow. First of all, we pick the dataset. Then, we perform data cleaning on the dataset using Apache Spark SQL and DataFrames. Next, we used datasets with 3 different technologies. MapReduce to perform word counts on text, URLs, hashtags, and usernames. Hive to perform queries. Finally, Spark MLlib to perform classification on text data. But before classification, we used NLTK to process the text dataset using natural language processing techniques.
 
 ### Dataset
 
