@@ -349,3 +349,5 @@ Our future work will focus on modeling our text data and apply a machine-learnin
 [2]. Natural language processing in Apache Spark using NLTK: https://towardsdatascience.com/natural-language-processing-in-apache-spark-using-nltk-part-1-2-58c68824f660
 
 [3]. Natural Language Toolkit: https://www.nltk.org/
+
+[4]. Preparing Text for Natural Language Processing: https://medium.com/datadriveninvestor/preparing-text-for-natural-language-processing-f93b11bfb3fe
