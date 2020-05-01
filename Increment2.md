@@ -300,11 +300,10 @@ In increment 2, we are preparing our text dataset to perform classification usin
 
 |Task| Status |
 | :------: | :------: | 
-| Data Cleaning | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png)|
-| Spark SQL and DataFrames | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) |
-|Hive - to Perform analysis queries| ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) |
+| Spark SQL and DataFrames - Data Cleaning | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) |
+|Hive - to Perform analysis queries | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) |
 | Map Reduce - word counts | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) | 
-| NLTK For text data pre-processing | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png)| 
+| NLTK - text data pre-processing | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png)| 
 
 
 * _**Description**_
@@ -338,8 +337,8 @@ Our future work will focus on modeling our text data and apply a machine-learnin
 
 | Student Name | Task |
 | :------: | :------: | 
-| Chen Sun | Topic Modeling using Apache Spark |
-| Muhammed Mohzary | Topic Modeling using Apache Spark |
+| Chen Sun | Text data modeling using Apache Spark |
+| Muhammed Mohzary | Text data modeling using Apache Spark |
 | Tiancheng Xie | Tweets Classification using Apache Spark  |
 | Jiaqing Lyu | Tweets Classification using Apache Spark   | 
 
