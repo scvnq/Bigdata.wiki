@@ -290,9 +290,9 @@ In increment 2, we are preparing our text dataset to perform classification usin
 
 4. Stopwords Removal: To remove the most commonly used words, we remove the word if it is in the list of stop words provided by NLTK.
 
-### Implementation
+### Implementation & Results
 
-### Results
+
 
 ### Project Management
 
@@ -305,8 +305,6 @@ In increment 2, we are preparing our text dataset to perform classification usin
 | Map Reduce - word counts | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png) | 
 | NLTK - text data pre-processing | ![](https://github.com/scvnq/Bigdata/blob/master/increment2/Documentation/icons8-checkmark-64.png)| 
 
-
-* _**Description**_
 
 * _**Responsibility (Task, Person)**_
 
