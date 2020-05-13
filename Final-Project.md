@@ -282,9 +282,11 @@ As shown in the code and result part, Naïve Bayes achieved a 0.763 accuracy sco
 | Jiaqing Lyu | MapReduce, word Count. Apache Spark MLlib   | 
 
 # 8.Project links:
+
 **GitHub:**
 
 https://github.com/scvnq/Bigdata/tree/master/final_project
+
 **Presentation Slide:**
 
  https://docs.google.com/presentation/d/1mgaWAuQ0ZW9BwzCfwUROizDhB8TOmHcCXwPOAGzBmoo/edit?usp=sharing
