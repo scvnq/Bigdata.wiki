@@ -1,9 +1,10 @@
 
 # Project: Twitter Abusive Behavior identification
 
-project link:https://github.com/scvnq/Bigdata/tree/master/final_project
+**Project link**:
 
-**Increment 2 part is at the bottom of this page**
+https://github.com/scvnq/Bigdata/tree/master/final_project
+
 
 ### Team5:
 
